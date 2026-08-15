@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="atm-container">
+
+    <header class="top-bar">
+
+        <div>
+            <h1>ATM Interface</h1>
+            <p id="welcomeText"></p>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+            Logout
+        </button>
+
+    </header>
+
+
+    <section class="balance-card">
+
+        <p>Available Balance</p>
+
+        <h2 id="balance">
+            ₹0.00
+        </h2>
+
+        <p id="accountInfo"></p>
+
+    </section>
+
+
+    <section class="menu-grid">
+
+        <button onclick="showHistory()">
+            📜
+            <span>Transaction History</span>
+        </button>
+
+        <button onclick="showWithdraw()">
+            💸
+            <span>Withdraw</span>
+        </button>
+
+        <button onclick="showDeposit()">
+            💰
+            <span>Deposit</span>
+        </button>
+
+        <button onclick="showTransfer()">
+            🔄
+            <span>Transfer</span>
+        </button>
+
+    </section>
+
+
+    <section class="transaction-panel">
+
+        <h2 id="panelTitle">
+            Select a Transaction
+        </h2>
+
+        <div id="panelContent">
+
+            <p class="instruction">
+                Select an option above to begin.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="history-section">
+
+        <h2>Transaction History</h2>
+
+        <div id="historyList">
+
+            <p class="empty">
+                No transactions yet.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <button class="quit-btn" onclick="quitATM()">
+        Quit ATM
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
